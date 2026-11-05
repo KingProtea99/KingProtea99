@@ -14,9 +14,3 @@ Windows + DirectX 12 for now.
 **[Get MealKit](https://github.com/MealKit-Engine/MealKit)** · **[Docs](https://mealkit.readthedocs.io)**
 
 Feedback and bug reports are welcome.
-
----
-
-### 안녕하세요 👋
-
-인텔 내장 그래픽 사무용 PC에서도 빠르게 돌아가는 경량 3D 멀티플레이어 게임 엔진 **[MealKit](https://github.com/MealKit-Engine/MealKit)** 을 만들고 있습니다. MIT 라이선스의 무료 오픈소스이고, 지금은 베타(v0.9)입니다. 피드백과 버그 제보를 환영합니다.
